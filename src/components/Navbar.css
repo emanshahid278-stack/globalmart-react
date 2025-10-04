@@ -1,0 +1,84 @@
+.navbar {
+  display: flex;
+  justify-content: space-between; /* logo left, links right */
+  align-items: center;
+  width: 100%;
+  padding: 1rem 3.2rem 1 rem 2.8rem;
+  background-color: #0F172A;
+  color: #CBD5E1;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Left side: logo + text */
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo-container img {
+  height: 50px;
+}
+
+.logo-text {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 1.7rem;
+  color: #38BDF8;
+  letter-spacing: 0.5px;
+}
+
+/* Right side: nav links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* keeps items right-aligned */
+  gap: 1.8rem;
+  list-style: none;
+  margin: 0;
+  padding-right: 0.6rem;
+  flex: 1;
+}
+
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+  color: #cbd5e1;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #38BDF8;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links .btn {
+  background-color: #38bdf8;
+  color: #0f172a;
+  padding: 0.45rem 0.9rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-links .btn:hover {
+  background-color: #0ea5e9;
+  color: #fff;
+}

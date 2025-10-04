@@ -1,0 +1,229 @@
+/* ---------- Root & Body ---------- */
+:root {
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+
+  --color-bg: #0F172A;
+  --color-text: #CBD5E1;
+  --color-accent: #38BDF8;
+  --color-card-bg: rgba(15, 23, 42, 0.85);
+  --radius: 10px;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* ---------- Links ---------- */
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+a:hover {
+  color: #0ea5e9;
+}
+
+/* ---------- Buttons ---------- */
+button {
+  font-family: var(--font-body);
+  border-radius: var(--radius);
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color: var(--color-accent);
+  color: #0F172A;
+}
+button:hover {
+  background-color: #0ea5e9;
+  color: #fff;
+}
+
+/* ---------- Hero Section ---------- */
+.hero {
+  text-align: center;
+  padding: 5rem 2rem;
+}
+.hero h1 {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+.hero p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+/* ---------- Featured Products ---------- */
+.product-section {
+  background: linear-gradient(180deg, #0F172A 0%, #1E293B 100%);
+  padding: 3rem 2rem;
+}
+
+.section-title {
+  text-align: center;
+  font-family: 'Poppins' ,sans-serif;
+  font-size: 2.2rem;
+  color: #ffffff;
+  font-weight: 600;
+  margin: 2rem 0 1.5rem;
+  letter-spacing: 0.5px;
+  text-transform: capitalize;
+
+  /* subtle white glow like the hero heading */
+  text-shadow:
+    0 0 6px rgba(255, 255, 255, 0.4),
+    0 0 12px rgba(255, 255, 255, 0.25),
+    0 0 20px rgba(255, 255, 255, 0.15);
+}
+
+/* ---------- Product Grid ---------- */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  padding: 0 2rem;
+  justify-items: center;
+}
+
+/* ---------- Product Card ---------- */
+.product-card {
+  background-color: rgba(30, 41, 59, 0.9);
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  width: 100%;
+  max-width: 260px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  border: 1px solid #38BDF8;
+  box-shadow: 0 8px 20px rgba(56, 189, 248, 0.25);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #fff;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+.product-card h3{
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+.product-card p {
+  color: #CBD5E1;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.product-card .btn {
+  width: 100%;
+  background-color: #38BDF8;
+  color: #0F172A;
+  border-radius: 8px;
+  padding: 0.6rem 0;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.product-card .btn:hover {
+  background-color: #0ea5e9;
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(14, 165, 233, 0.4);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+
+  .product-card {
+    padding: 1rem;
+  }
+
+  .product-card img {
+    height: 160px;
+  }
+}
+
+/* ---------- Cart Page ---------- */
+.cart-page {
+  padding: 2rem;
+}
+.cart-page h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  border-radius: var(--radius);
+  margin-bottom: 15px;
+  background-color: var(--color-card-bg);
+}
+.cart-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 2px solid #fff;
+}
+.cart-item div { flex: 1; }
+.cart-item button {
+  background-color: var(--color-accent);
+  color: #0F172A;
+  border: none;
+  padding: 4px 10px;
+  border-radius: var(--radius);
+}
+.cart-item button:hover {
+  background-color: #0ea5e9;
+  color: #fff;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 2rem;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--color-text);
+  background-color: rgba(15,23,42,0.95);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .hero h1 { font-size: 2.25rem; }
+  .section-title { font-size: 1.75rem; }
+  .product-grid { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+}
